@@ -11,8 +11,8 @@
 // `npm test` fails if this file and assets/shop-config.js disagree.
 
 export const PRODUCTS = [
-  { id: "bn-4oz", name: "Butterfly Nectar — 4oz Jar", price: 2139 },
-  { id: "bn-8oz", name: "Butterfly Nectar — 8oz Jar", price: 2790 }
+  { id: "bn-4oz", name: "Butterfly Nectar — 4oz Jar", price: 1488 },
+  { id: "bn-8oz", name: "Butterfly Nectar — 8oz Jar", price: 2325 }
 ];
 
 export const MAX_QTY_PER_ITEM = 20;
